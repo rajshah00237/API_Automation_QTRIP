@@ -37,6 +37,8 @@ import models.request.LoginRequest;
 import models.request.RegisterRequest;
 import models.request.ReservationRequest;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
@@ -79,7 +81,9 @@ public class TestDataBuilder {
 
     // 🔹 Generate future date (important: past date will fail API)
     public static String getFutureDate() {
-        return "2026-05-10"; // keep simple OR make dynamic if needed
+        return LocalDate.now()
+                .plusDays(1)
+                .format(DateTimeFormatter.ofPattern("yyyy-MM-dd"));
     }
 
     // 🔹 Fetch random adventureId dynamically

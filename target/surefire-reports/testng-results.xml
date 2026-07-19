@@ -2,86 +2,86 @@
 <testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-30T19:30:08 IST" name="API Suite" finished-at="2026-04-30T19:30:16 IST" duration-ms="8139">
+  <suite started-at="2026-07-20T00:34:38 IST" name="API Suite" finished-at="2026-07-20T00:34:47 IST" duration-ms="9833">
     <groups>
     </groups>
-    <test started-at="2026-04-30T19:30:08 IST" name="Regression Tests" finished-at="2026-04-30T19:30:16 IST" duration-ms="8139">
+    <test started-at="2026-07-20T00:34:38 IST" name="Regression Tests" finished-at="2026-07-20T00:34:47 IST" duration-ms="9833">
       <class name="tests.ReservationTests">
-        <test-method is-config="true" signature="setupUser()[pri:0, instance:tests.ReservationTests@18271936]" started-at="2026-04-30T19:30:15 IST" name="setupUser" finished-at="2026-04-30T19:30:15 IST" duration-ms="327" status="PASS">
+        <test-method is-config="true" signature="setupUser()[pri:0, instance:tests.ReservationTests@18271936]" started-at="2026-07-20T00:34:44 IST" name="setupUser" finished-at="2026-07-20T00:34:44 IST" duration-ms="505" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupUser -->
-        <test-method signature="testCreateReservation()[pri:1, instance:tests.ReservationTests@18271936]" started-at="2026-04-30T19:30:15 IST" name="testCreateReservation" finished-at="2026-04-30T19:30:15 IST" duration-ms="109" status="PASS">
+        <test-method signature="testCreateReservation()[pri:1, instance:tests.ReservationTests@18271936]" started-at="2026-07-20T00:34:44 IST" name="testCreateReservation" finished-at="2026-07-20T00:34:44 IST" duration-ms="105" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCreateReservation -->
-        <test-method signature="testMissingFields()[pri:2, instance:tests.ReservationTests@18271936]" started-at="2026-04-30T19:30:15 IST" name="testMissingFields" finished-at="2026-04-30T19:30:15 IST" duration-ms="98" status="PASS">
+        <test-method signature="testMissingFields()[pri:2, instance:tests.ReservationTests@18271936]" started-at="2026-07-20T00:34:44 IST" name="testMissingFields" finished-at="2026-07-20T00:34:44 IST" duration-ms="105" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testMissingFields -->
-        <test-method signature="testGetReservations()[pri:3, instance:tests.ReservationTests@18271936]" started-at="2026-04-30T19:30:15 IST" name="testGetReservations" finished-at="2026-04-30T19:30:16 IST" duration-ms="357" status="PASS">
+        <test-method signature="testGetReservations()[pri:3, instance:tests.ReservationTests@18271936]" started-at="2026-07-20T00:34:44 IST" name="testGetReservations" finished-at="2026-07-20T00:34:45 IST" duration-ms="534" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetReservations -->
-        <test-method signature="testCancelReservation()[pri:4, instance:tests.ReservationTests@18271936]" started-at="2026-04-30T19:30:16 IST" name="testCancelReservation" finished-at="2026-04-30T19:30:16 IST" duration-ms="487" status="PASS">
+        <test-method signature="testCancelReservation()[pri:4, instance:tests.ReservationTests@18271936]" started-at="2026-07-20T00:34:45 IST" name="testCancelReservation" finished-at="2026-07-20T00:34:47 IST" duration-ms="2507" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCancelReservation -->
       </class> <!-- tests.ReservationTests -->
       <class name="tests.AuthTests">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:07 IST" name="setup" finished-at="2026-04-30T19:30:08 IST" duration-ms="920" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:37 IST" name="setup" finished-at="2026-07-20T00:34:38 IST" duration-ms="535" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testRegisterValidUser()[pri:1, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:08 IST" name="testRegisterValidUser" finished-at="2026-04-30T19:30:12 IST" duration-ms="3535" status="PASS">
+        <test-method signature="testRegisterValidUser()[pri:1, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:38 IST" name="testRegisterValidUser" finished-at="2026-07-20T00:34:40 IST" duration-ms="2507" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testRegisterValidUser -->
-        <test-method signature="testDuplicateEmail()[pri:2, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:12 IST" name="testDuplicateEmail" finished-at="2026-04-30T19:30:12 IST" duration-ms="213" status="PASS">
+        <test-method signature="testDuplicateEmail()[pri:2, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:40 IST" name="testDuplicateEmail" finished-at="2026-07-20T00:34:40 IST" duration-ms="225" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testDuplicateEmail -->
-        <test-method signature="testInvalidPassword()[pri:3, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:12 IST" name="testInvalidPassword" finished-at="2026-04-30T19:30:12 IST" duration-ms="100" status="PASS">
+        <test-method signature="testInvalidPassword()[pri:3, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:40 IST" name="testInvalidPassword" finished-at="2026-07-20T00:34:42 IST" duration-ms="1353" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testInvalidPassword -->
-        <test-method signature="testLoginValid()[pri:4, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:12 IST" name="testLoginValid" finished-at="2026-04-30T19:30:14 IST" duration-ms="1578" status="PASS">
+        <test-method signature="testLoginValid()[pri:4, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:42 IST" name="testLoginValid" finished-at="2026-07-20T00:34:43 IST" duration-ms="990" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLoginValid -->
-        <test-method signature="testLoginWrongPassword()[pri:5, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:14 IST" name="testLoginWrongPassword" finished-at="2026-04-30T19:30:14 IST" duration-ms="207" status="PASS">
+        <test-method signature="testLoginWrongPassword()[pri:5, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:43 IST" name="testLoginWrongPassword" finished-at="2026-07-20T00:34:43 IST" duration-ms="145" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLoginWrongPassword -->
-        <test-method signature="testNoTokenAccess()[pri:6, instance:tests.AuthTests@2d901eb0]" started-at="2026-04-30T19:30:14 IST" name="testNoTokenAccess" finished-at="2026-04-30T19:30:14 IST" duration-ms="115" status="PASS">
+        <test-method signature="testNoTokenAccess()[pri:6, instance:tests.AuthTests@2d901eb0]" started-at="2026-07-20T00:34:43 IST" name="testNoTokenAccess" finished-at="2026-07-20T00:34:43 IST" duration-ms="99" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNoTokenAccess -->
       </class> <!-- tests.AuthTests -->
       <class name="tests.AdventureTests">
-        <test-method signature="testGetAdventureDetail()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-04-30T19:30:15 IST" name="testGetAdventureDetail" finished-at="2026-04-30T19:30:15 IST" duration-ms="169" status="PASS">
+        <test-method signature="testGetAdventureDetail()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-07-20T00:34:43 IST" name="testGetAdventureDetail" finished-at="2026-07-20T00:34:43 IST" duration-ms="156" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAdventureDetail -->
-        <test-method signature="testGetAdventuresByCity()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-04-30T19:30:15 IST" name="testGetAdventuresByCity" finished-at="2026-04-30T19:30:15 IST" duration-ms="77" status="PASS">
+        <test-method signature="testGetAdventuresByCity()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-07-20T00:34:43 IST" name="testGetAdventuresByCity" finished-at="2026-07-20T00:34:44 IST" duration-ms="87" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAdventuresByCity -->
-        <test-method signature="testInvalidCity()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-04-30T19:30:15 IST" name="testInvalidCity" finished-at="2026-04-30T19:30:15 IST" duration-ms="138" status="PASS">
+        <test-method signature="testInvalidCity()[pri:0, instance:tests.AdventureTests@909217e]" started-at="2026-07-20T00:34:44 IST" name="testInvalidCity" finished-at="2026-07-20T00:34:44 IST" duration-ms="81" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testInvalidCity -->
       </class> <!-- tests.AdventureTests -->
       <class name="tests.CityTests">
-        <test-method signature="testGetAllCities()[pri:1, instance:tests.CityTests@72035809]" started-at="2026-04-30T19:30:14 IST" name="testGetAllCities" finished-at="2026-04-30T19:30:14 IST" duration-ms="82" status="PASS">
+        <test-method signature="testGetAllCities()[pri:1, instance:tests.CityTests@72035809]" started-at="2026-07-20T00:34:43 IST" name="testGetAllCities" finished-at="2026-07-20T00:34:43 IST" duration-ms="65" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetAllCities -->
-        <test-method signature="testSearchValidCity()[pri:2, instance:tests.CityTests@72035809]" started-at="2026-04-30T19:30:14 IST" name="testSearchValidCity" finished-at="2026-04-30T19:30:14 IST" duration-ms="80" status="PASS">
+        <test-method signature="testSearchValidCity()[pri:2, instance:tests.CityTests@72035809]" started-at="2026-07-20T00:34:43 IST" name="testSearchValidCity" finished-at="2026-07-20T00:34:43 IST" duration-ms="91" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testSearchValidCity -->
-        <test-method signature="testSearchShortQuery()[pri:3, instance:tests.CityTests@72035809]" started-at="2026-04-30T19:30:14 IST" name="testSearchShortQuery" finished-at="2026-04-30T19:30:15 IST" duration-ms="59" status="PASS">
+        <test-method signature="testSearchShortQuery()[pri:3, instance:tests.CityTests@72035809]" started-at="2026-07-20T00:34:43 IST" name="testSearchShortQuery" finished-at="2026-07-20T00:34:43 IST" duration-ms="46" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testSearchShortQuery -->

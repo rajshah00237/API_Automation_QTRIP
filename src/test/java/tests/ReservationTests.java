@@ -12,7 +12,6 @@ import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 import utils.TestDataBuilder;
-
 import java.util.List;
 import java.util.Map;
 
@@ -142,7 +141,7 @@ public class ReservationTests extends BaseTest {
                 .then()
                 .statusCode(200);
 
-        // Step 4: Get reservations (IMPORTANT FIX)
+        // Step 4: Get reservations
         Response getRes = ReservationAPI.getReservations(token, userId);
 
         getRes.then().statusCode(200);

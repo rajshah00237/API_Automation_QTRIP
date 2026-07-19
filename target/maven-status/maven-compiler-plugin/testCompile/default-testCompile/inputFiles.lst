@@ -1,19 +1,19 @@
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\tests\AuthTests.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\utils\TestDataBuilder.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\endpoints\ReservationAPI.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\models\request\LoginRequest.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\models\request\DeleteReservationRequest.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\endpoints\AuthAPI.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\utils\TokenManager.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\constants\Routes.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\models\request\RegisterRequest.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\tests\ReservationTests.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\endpoints\CityAPI.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\utils\ConfigReader.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\tests\CityTests.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\endpoints\AdventureAPI.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\models\request\ReservationRequest.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\tests\AdventureTests.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\base\BaseTest.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\utils\TestContext.java
-C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\src\test\java\validators\CityValidator.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\tests\CityTests.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\endpoints\ReservationAPI.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\tests\AuthTests.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\utils\TestDataBuilder.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\models\request\RegisterRequest.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\validators\CityValidator.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\models\request\LoginRequest.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\utils\TokenManager.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\base\BaseTest.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\models\request\DeleteReservationRequest.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\models\request\ReservationRequest.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\endpoints\AdventureAPI.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\endpoints\AuthAPI.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\utils\ConfigReader.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\tests\AdventureTests.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\utils\TestContext.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\constants\Routes.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\endpoints\CityAPI.java
+C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\src\test\java\tests\ReservationTests.java

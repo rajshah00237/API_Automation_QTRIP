@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="10.977" tests="16" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="11.665" tests="16" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\target\test-classes;C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\target\classes;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\dell\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\dell\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\dell\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\dell\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\dell\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\dell\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\dell\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\dell\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\dell\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-simple\2.0.12\slf4j-simple-2.0.12.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;"/>
+    <property name="java.class.path" value="C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\target\test-classes;C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\target\classes;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\dell\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\dell\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\dell\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\dell\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\dell\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\dell\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\dell\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\dell\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\dell\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-simple\2.0.12\slf4j-simple-2.0.12.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="C:\Users\dell\AppData\Local\Temp\surefire15078295314395491394\surefirebooter-20260430193005411_3.jar C:\Users\dell\AppData\Local\Temp\surefire15078295314395491394 2026-04-30T19-30-04_983-jvmRun1 surefire-20260430193005411_1tmp surefire_0-20260430193005411_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\dell\AppData\Local\Temp\surefire433328630247405320\surefirebooter-20260720003435399_3.jar C:\Users\dell\AppData\Local\Temp\surefire433328630247405320 2026-07-20T00-34-35_137-jvmRun1 surefire-20260720003435399_1tmp surefire_0-20260720003435399_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\target\test-classes;C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP\target\classes;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\dell\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\dell\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\dell\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\dell\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\dell\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\dell\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\dell\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\dell\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\dell\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-simple\2.0.12\slf4j-simple-2.0.12.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;"/>
+    <property name="surefire.test.class.path" value="C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\target\test-classes;C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP\target\classes;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\dell\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\dell\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\dell\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\dell\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\dell\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\dell\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\dell\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\dell\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\dell\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\dell\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\dell\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\dell\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\dell\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\dell\.m2\repository\org\slf4j\slf4j-simple\2.0.12\slf4j-simple-2.0.12.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\dell\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\dell"/>
     <property name="user.language" value="en"/>
@@ -25,12 +25,12 @@
     <property name="java.version.date" value="2023-01-17"/>
     <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
     <property name="file.separator" value="\"/>
-    <property name="basedir" value="C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP"/>
+    <property name="basedir" value="C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\dell\AppData\Local\Temp\surefire15078295314395491394\surefirebooter-20260430193005411_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\dell\AppData\Local\Temp\surefire433328630247405320\surefirebooter-20260720003435399_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.6+9-LTS-190"/>
@@ -44,19 +44,19 @@
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\dell\AppData\Local\Temp\"/>
     <property name="java.version" value="17.0.6"/>
-    <property name="user.dir" value="C:\Users\dell\OneDrive\Desktop\Raj\Full Stack Tester RoadMap\API Testing\API Automation Testing\Api Automation Project\QTRIP"/>
+    <property name="user.dir" value="C:\Users\dell\OneDrive\Desktop\Namora\API_Automation\API_Automation_QTRIP"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\dell\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.2;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Java\jdk-17\bin\java_home;C:\Program Files\nodejs\node_modules;C:\Program Files\TortoiseGit\bin;&quot;;C:\Program Files\Java\jdk-17\bin&quot;;C:\apache-maven-3.9.2\bin;C:\Android\sdk\platform-tools;C:\Program Files\Docker\Docker\resources\bin;C:\Python 3.11;C:\Users\dell\AppData\Local\Programs\Python\Python312\python.exe;C:\Program Files\nodejs\;C:\Program Files\PostgreSQL\18\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python310\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Java\jdk-17\bin;;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\dell\AppData\Roaming\npm;c:\Users\dell\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.2;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-17\bin;C:\Program Files\Java\jdk-17\bin\java_home;C:\Program Files\nodejs\node_modules;C:\Program Files\TortoiseGit\bin;&quot;;C:\Program Files\Java\jdk-17\bin&quot;;C:\apache-maven-3.9.2\bin;C:\Android\sdk\platform-tools;C:\Program Files\Docker\Docker\resources\bin;C:\Python 3.11;C:\Users\dell\AppData\Local\Programs\Python\Python312\python.exe;C:\Program Files\nodejs\;C:\Program Files\PostgreSQL\18\bin;C:\Users\dell\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python312\;C:\Users\dell\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\dell\AppData\Local\Programs\Python\Python310\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\dell\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Java\jdk-17\bin;;C:\Users\dell\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\dell\AppData\Roaming\npm;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="java.vendor" value="Oracle Corporation"/>
     <property name="java.vm.version" value="17.0.6+9-LTS-190"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testRegisterValidUser" classname="tests.AuthTests" time="3.754">
+  <testcase name="testRegisterValidUser" classname="tests.AuthTests" time="2.573">
     <system-out><![CDATA[Base URI set to: https://qtrip-backend.labs.crio.do/api/v1
 Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
@@ -71,7 +71,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_1731ec98073f429f8f617f1148895340@test.com",
+    "email": "user_7ee744ced87d4fbf829dc8f2cd31f0d6@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -80,7 +80,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:11 GMT
+Date: Sun, 19 Jul 2026 19:04:40 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -89,7 +89,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testDuplicateEmail" classname="tests.AuthTests" time="0.299">
+  <testcase name="testDuplicateEmail" classname="tests.AuthTests" time="0.23">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -103,7 +103,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_da2814c5e0684f3cbbdf401105e27c4e@test.com",
+    "email": "user_ca1eacf5d31b4b05823eff9ef769af50@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -112,7 +112,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:11 GMT
+Date: Sun, 19 Jul 2026 19:04:40 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -132,7 +132,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_da2814c5e0684f3cbbdf401105e27c4e@test.com",
+    "email": "user_ca1eacf5d31b4b05823eff9ef769af50@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -141,7 +141,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 50
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:11 GMT
+Date: Sun, 19 Jul 2026 19:04:40 GMT
 Etag: W/"32-V0HjoCsqFVp9mO3eXsuJ602s64g"
 X-Powered-By: Express
 
@@ -151,7 +151,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testInvalidPassword" classname="tests.AuthTests" time="0.061">
+  <testcase name="testInvalidPassword" classname="tests.AuthTests" time="1.381">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -165,7 +165,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_4a253a19c61441d38ed401a7d6677ecf@test.com",
+    "email": "user_dde32ba097ea478b8ad8b9f41818fd33@test.com",
     "password": "123",
     "confirmpassword": "123"
 }
@@ -174,7 +174,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 66
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:11 GMT
+Date: Sun, 19 Jul 2026 19:04:42 GMT
 Etag: W/"42-oq/HyuDxhIlSqhN5CK4VTv7efmY"
 X-Powered-By: Express
 
@@ -184,7 +184,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testLoginValid" classname="tests.AuthTests" time="1.535">
+  <testcase name="testLoginValid" classname="tests.AuthTests" time="0.958">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -198,7 +198,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_749574ad7f3e4afe805235b63b420a2c@test.com",
+    "email": "user_66c56996aa2642bdbdfc61b105df6309@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -207,7 +207,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:11 GMT
+Date: Sun, 19 Jul 2026 19:04:42 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -227,7 +227,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_749574ad7f3e4afe805235b63b420a2c@test.com",
+    "email": "user_66c56996aa2642bdbdfc61b105df6309@test.com",
     "password": "Password123"
 }
 HTTP/1.1 201 Created
@@ -235,20 +235,20 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 264
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:12 GMT
-Etag: W/"108-kmECe1Sn2RI7rzkUOL906kyQNUw"
+Date: Sun, 19 Jul 2026 19:04:42 GMT
+Etag: W/"108-FcCZPAc2d2T/PJQNVjxoicrJjYM"
 X-Powered-By: Express
 
 {
     "success": true,
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzQ5NTc0YWQ3ZjNlNGFmZTgwNTIzNWI2M2I0MjBhMmNAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTIsImV4cCI6MTc3NzU3OTIxMn0.UXE-36PsSyLNwrd6HEKpwkxTp0GaBHPTU3WCNNWoL3Q",
-        "id": "ba3wm7hXwsAJAfH0"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNjZjNTY5OTZhYTI2NDJiZGJkZmM2MWIxMDVkZjYzMDlAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODIsImV4cCI6MTc4NDUwOTQ4Mn0.myHboTmhbcYAnX0z30vrM5xmUB1L1_9puQnEI_5VuCM",
+        "id": "YHY0aP7pBvcqBk5O"
     }
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testLoginWrongPassword" classname="tests.AuthTests" time="0.283">
+  <testcase name="testLoginWrongPassword" classname="tests.AuthTests" time="0.175">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -262,7 +262,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_fb08fb10a84c44e089ab2d19b63c0396@test.com",
+    "email": "user_4048481499eb439caa003945e9b3ecbc@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -271,7 +271,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:13 GMT
+Date: Sun, 19 Jul 2026 19:04:43 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -291,7 +291,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_fb08fb10a84c44e089ab2d19b63c0396@test.com",
+    "email": "user_4048481499eb439caa003945e9b3ecbc@test.com",
     "password": "wrongpass"
 }
 HTTP/1.1 403 Forbidden
@@ -299,7 +299,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 51
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:13 GMT
+Date: Sun, 19 Jul 2026 19:04:43 GMT
 Etag: W/"33-j79vIrI0KuLseVuF64o6ccv1V70"
 X-Powered-By: Express
 
@@ -309,14 +309,14 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testNoTokenAccess" classname="tests.AuthTests" time="0.029"/>
-  <testcase name="testGetAllCities" classname="tests.CityTests" time="0.098"/>
-  <testcase name="testSearchValidCity" classname="tests.CityTests" time="0.07"/>
-  <testcase name="testSearchShortQuery" classname="tests.CityTests" time="0.062"/>
-  <testcase name="testGetAdventureDetail" classname="tests.AdventureTests" time="0.185"/>
-  <testcase name="testGetAdventuresByCity" classname="tests.AdventureTests" time="0.071"/>
-  <testcase name="testInvalidCity" classname="tests.AdventureTests" time="0.14"/>
-  <testcase name="testCreateReservation" classname="tests.ReservationTests" time="0.404">
+  <testcase name="testNoTokenAccess" classname="tests.AuthTests" time="0.068"/>
+  <testcase name="testGetAllCities" classname="tests.CityTests" time="0.067"/>
+  <testcase name="testSearchValidCity" classname="tests.CityTests" time="0.1"/>
+  <testcase name="testSearchShortQuery" classname="tests.CityTests" time="0.059"/>
+  <testcase name="testGetAdventureDetail" classname="tests.AdventureTests" time="0.16"/>
+  <testcase name="testGetAdventuresByCity" classname="tests.AdventureTests" time="0.089"/>
+  <testcase name="testInvalidCity" classname="tests.AdventureTests" time="0.08"/>
+  <testcase name="testCreateReservation" classname="tests.ReservationTests" time="0.18">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -330,7 +330,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_72425fc3cf5b4fd085b391137ea7eea6@test.com",
+    "email": "user_3a7c312c6c8f4e6c97de53ec68584b77@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -339,7 +339,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:14 GMT
+Date: Sun, 19 Jul 2026 19:04:44 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -359,7 +359,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_72425fc3cf5b4fd085b391137ea7eea6@test.com",
+    "email": "user_3a7c312c6c8f4e6c97de53ec68584b77@test.com",
     "password": "Password123"
 }
 HTTP/1.1 201 Created
@@ -367,15 +367,15 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 264
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:14 GMT
-Etag: W/"108-3ALyjl3TP59MTRXLMXSX/S9owIE"
+Date: Sun, 19 Jul 2026 19:04:44 GMT
+Etag: W/"108-b7vqAduhO7rUzwa2DKPpWzKbBP8"
 X-Powered-By: Express
 
 {
     "success": true,
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzI0MjVmYzNjZjViNGZkMDg1YjM5MTEzN2VhN2VlYTZAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTQsImV4cCI6MTc3NzU3OTIxNH0._SpT6zNqk_WpEDeRRCMdpPjCaaVL8YRtL094t1ZZTC8",
-        "id": "aRPtjueIvTxz0Xj6"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfM2E3YzMxMmM2YzhmNGU2Yzk3ZGU1M2VjNjg1ODRiNzdAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODQsImV4cCI6MTc4NDUwOTQ4NH0.YzOUYTlnxI-aoQu8FLZ9nDuXD0Qmz0oh3CS3GpUJYn0",
+        "id": "YlsbJTJb4cZ6fhBf"
     }
 }
 Request method:	POST
@@ -385,16 +385,16 @@ Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
-Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzI0MjVmYzNjZjViNGZkMDg1YjM5MTEzN2VhN2VlYTZAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTQsImV4cCI6MTc3NzU3OTIxNH0._SpT6zNqk_WpEDeRRCMdpPjCaaVL8YRtL094t1ZZTC8
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfM2E3YzMxMmM2YzhmNGU2Yzk3ZGU1M2VjNjg1ODRiNzdAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODQsImV4cCI6MTc4NDUwOTQ4NH0.YzOUYTlnxI-aoQu8FLZ9nDuXD0Qmz0oh3CS3GpUJYn0
 				Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "userId": "aRPtjueIvTxz0Xj6",
+    "userId": "YlsbJTJb4cZ6fhBf",
     "name": "testuser",
-    "date": "2026-05-10",
+    "date": "2026-07-21",
     "person": "2",
     "adventure": "2447910730"
 }
@@ -403,7 +403,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:14 GMT
+Date: Sun, 19 Jul 2026 19:04:44 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -412,7 +412,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testMissingFields" classname="tests.ReservationTests" time="0.007">
+  <testcase name="testMissingFields" classname="tests.ReservationTests" time="0.37">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/reservations/new
 Proxy:			<none>
@@ -420,7 +420,7 @@ Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
-Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzI0MjVmYzNjZjViNGZkMDg1YjM5MTEzN2VhN2VlYTZAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTQsImV4cCI6MTc3NzU3OTIxNH0._SpT6zNqk_WpEDeRRCMdpPjCaaVL8YRtL094t1ZZTC8
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfM2E3YzMxMmM2YzhmNGU2Yzk3ZGU1M2VjNjg1ODRiNzdAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODQsImV4cCI6MTc4NDUwOTQ4NH0.YzOUYTlnxI-aoQu8FLZ9nDuXD0Qmz0oh3CS3GpUJYn0
 				Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
@@ -438,7 +438,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 103
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:14 GMT
+Date: Sun, 19 Jul 2026 19:04:44 GMT
 Etag: W/"67-HImyQIZHT1Dn0N/EtDjmj2J4dbY"
 X-Powered-By: Express
 
@@ -448,7 +448,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testGetReservations" classname="tests.ReservationTests" time="0.17">
+  <testcase name="testGetReservations" classname="tests.ReservationTests" time="0.337">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -462,7 +462,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_a99b68e64ca54459a777820c5bf0dcc0@test.com",
+    "email": "user_43e96050771d4b5ba9dce36162f190ca@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -471,7 +471,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:14 GMT
+Date: Sun, 19 Jul 2026 19:04:44 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -491,7 +491,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_a99b68e64ca54459a777820c5bf0dcc0@test.com",
+    "email": "user_43e96050771d4b5ba9dce36162f190ca@test.com",
     "password": "Password123"
 }
 HTTP/1.1 201 Created
@@ -499,15 +499,15 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 264
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
-Etag: W/"108-XOw8e36M37P9swCnWhJC5RaK5aY"
+Date: Sun, 19 Jul 2026 19:04:44 GMT
+Etag: W/"108-LF12ip5wwYdPLzshN7yDco5Xt1w"
 X-Powered-By: Express
 
 {
     "success": true,
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfYTk5YjY4ZTY0Y2E1NDQ1OWE3Nzc4MjBjNWJmMGRjYzBAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTUsImV4cCI6MTc3NzU3OTIxNX0.QQDpwIKNeo44qxWE8xzAlS2TEFp7X9wqy0u7t_bu7DI",
-        "id": "eEjMJl5zqYyQpeL4"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNDNlOTYwNTA3NzFkNGI1YmE5ZGNlMzYxNjJmMTkwY2FAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODQsImV4cCI6MTc4NDUwOTQ4NH0.WfYiujz96fx_G2Y4l3mQI2modhvzIFdnTm-wa8rQBeo",
+        "id": "hMWxFqUNLxHTpDeN"
     }
 }
 Request method:	POST
@@ -517,25 +517,25 @@ Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
-Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfYTk5YjY4ZTY0Y2E1NDQ1OWE3Nzc4MjBjNWJmMGRjYzBAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTUsImV4cCI6MTc3NzU3OTIxNX0.QQDpwIKNeo44qxWE8xzAlS2TEFp7X9wqy0u7t_bu7DI
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNDNlOTYwNTA3NzFkNGI1YmE5ZGNlMzYxNjJmMTkwY2FAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODQsImV4cCI6MTc4NDUwOTQ4NH0.WfYiujz96fx_G2Y4l3mQI2modhvzIFdnTm-wa8rQBeo
 				Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "userId": "eEjMJl5zqYyQpeL4",
+    "userId": "hMWxFqUNLxHTpDeN",
     "name": "testuser",
-    "date": "2026-05-10",
+    "date": "2026-07-21",
     "person": "2",
-    "adventure": "3727396712"
+    "adventure": "2211420097"
 }
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
+Date: Sun, 19 Jul 2026 19:04:45 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -544,7 +544,7 @@ X-Powered-By: Express
 }
 ]]></system-out>
   </testcase>
-  <testcase name="testCancelReservation" classname="tests.ReservationTests" time="0.492">
+  <testcase name="testCancelReservation" classname="tests.ReservationTests" time="2.385">
     <system-out><![CDATA[Request method:	POST
 Request URI:	https://qtrip-backend.labs.crio.do/api/v1/register
 Proxy:			<none>
@@ -558,7 +558,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_722249d72c8840f78ec18ab31302a784@test.com",
+    "email": "user_cf94b10a37ef485085fdae6faaa99d11@test.com",
     "password": "Password123",
     "confirmpassword": "Password123"
 }
@@ -567,7 +567,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
+Date: Sun, 19 Jul 2026 19:04:46 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -587,7 +587,7 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "email": "user_722249d72c8840f78ec18ab31302a784@test.com",
+    "email": "user_cf94b10a37ef485085fdae6faaa99d11@test.com",
     "password": "Password123"
 }
 HTTP/1.1 201 Created
@@ -595,15 +595,15 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 264
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
-Etag: W/"108-7RN8zykyVlWV7o/clxmfoO/VIwI"
+Date: Sun, 19 Jul 2026 19:04:46 GMT
+Etag: W/"108-kCFkFP2jc14EMn5yUru8Vl+OBFc"
 X-Powered-By: Express
 
 {
     "success": true,
     "data": {
-        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzIyMjQ5ZDcyYzg4NDBmNzhlYzE4YWIzMTMwMmE3ODRAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTUsImV4cCI6MTc3NzU3OTIxNX0.ngd5JJzb5iRixqxltlSJSBQUHpglzXlBoyiqYgJh-bI",
-        "id": "ngsLYQRUUbPQ5eLT"
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfY2Y5NGIxMGEzN2VmNDg1MDg1ZmRhZTZmYWFhOTlkMTFAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODYsImV4cCI6MTc4NDUwOTQ4Nn0.Tn8ihTqhqHS3GQgvd89OPntZ6Xa_sppfBwbFUF9dtYk",
+        "id": "Nk2MSnAwKOgN0kNf"
     }
 }
 Request method:	POST
@@ -613,25 +613,25 @@ Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
-Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfNzIyMjQ5ZDcyYzg4NDBmNzhlYzE4YWIzMTMwMmE3ODRAdGVzdC5jb20iLCJpYXQiOjE3Nzc1NTc2MTUsImV4cCI6MTc3NzU3OTIxNX0.ngd5JJzb5iRixqxltlSJSBQUHpglzXlBoyiqYgJh-bI
+Headers:		Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXJfY2Y5NGIxMGEzN2VmNDg1MDg1ZmRhZTZmYWFhOTlkMTFAdGVzdC5jb20iLCJpYXQiOjE3ODQ0ODc4ODYsImV4cCI6MTc4NDUwOTQ4Nn0.Tn8ihTqhqHS3GQgvd89OPntZ6Xa_sppfBwbFUF9dtYk
 				Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "userId": "ngsLYQRUUbPQ5eLT",
+    "userId": "Nk2MSnAwKOgN0kNf",
     "name": "testuser",
-    "date": "2026-05-10",
+    "date": "2026-07-21",
     "person": "2",
-    "adventure": "2447910730"
+    "adventure": "2211420097"
 }
 HTTP/1.1 200 OK
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
+Date: Sun, 19 Jul 2026 19:04:46 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
@@ -643,7 +643,7 @@ Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=2592000
 Content-Length: 16
 Content-Type: application/json; charset=utf-8
-Date: Thu, 30 Apr 2026 14:00:15 GMT
+Date: Sun, 19 Jul 2026 19:04:47 GMT
 Etag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
 X-Powered-By: Express
 
